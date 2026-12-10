@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+/* Guarda los colores que se reutilizan en el sitio. */
+:root {
+  --studio-primary-hover: #654741;
+  --studio-text: #654944;
+  --studio-muted: #806963;
+  --studio-background: #F8F5F0;
+  --studio-primary: #76534E;
+  --studio-rose-pale: #F6EDEB;
+  --studio-rose-light: #EAD8D2;
+  --studio-rose: #D8B9B3;
+  --studio-nav-border: #D0AAA3;
+  --studio-account-border: #B88F87;
+  --studio-surface-border: #E0C9C3;
+  --studio-button-border: #87645E;
+  --studio-field-border: #B88D86;
+  --studio-focus: #975B53;
+  --studio-input-text: #4E3B37;
+  --studio-input-border: #BFA49E;
+  --studio-invalid-border: #B91C1C;
+  --studio-error-text: #991B1B;
+  --studio-danger: #B42318;
+  --studio-danger-hover: #8F1D13;
+
+  /* Define la letra, el texto y el fondo de la aplicación. */
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--studio-text);
+  background: var(--studio-background);
+  font-synthesis: none;
+}
+
+/* Ajusta el tamaño de los elementos y los estilos básicos de la página. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: min(320px, 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Cambia el cursor según si el botón está habilitado. */
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* Resalta el elemento que recibe el foco con el teclado. */
+:focus-visible {
+  outline: 3px solid var(--studio-focus);
+  outline-offset: 2px;
+}
+
+/* Da estilo a los campos y marca los que tienen errores. */
+.form-input {
+  display: block;
+  width: 100%;
+  padding: .65rem .85rem;
+  background: white;
+  color: var(--studio-input-text);
+  border: 1px solid var(--studio-input-border);
+  border-radius: .55rem;
+}
+
+.form-input[aria-invalid="true"] {
+  border-color: var(--studio-invalid-border);
+}
+
+.field-error {
+  color: var(--studio-error-text);
+  font-size: .875rem;
+  margin-top: .25rem;
+}
+
+/* Define los estilos compartidos para textos, títulos y etiquetas. */
+.muted {
+  color: var(--studio-muted);
+}
+
+.section-heading {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: var(--studio-primary);
+}
+
+.pill {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: .25rem .7rem;
+  font-size: .75rem;
+  font-weight: 700;
+}

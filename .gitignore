@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Compilaciones
+dist/
+dist-ssr/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+*.local
+
+# Archivos temporales
+logs/
+*.log
